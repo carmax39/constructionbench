@@ -1,0 +1,8 @@
+# Never uploaded: this repo is meant to go public, and its history goes public with it.
+
+# Un-anonymized original drawings
+originals/
+
+# Target output copied from the sources of truth (the answers stay private)
+expected-output/
+private/
