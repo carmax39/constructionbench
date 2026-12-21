@@ -2,7 +2,7 @@
 
 An independent benchmark of how well AI models and takeoff software read construction drawings. The first trade is countertops: given a drawing set, produce a countertop takeoff.
 
-Status: private draft. Nothing here is frozen and no results have been run.
+Status: public draft. Nothing here is frozen and no results have been run.
 
 Disclosure: ConstructionBench is run by the builder of Counterly, a countertop takeoff product.
 
